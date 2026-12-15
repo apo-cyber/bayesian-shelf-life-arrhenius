@@ -1,14 +1,16 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite it as below."
 type: software
-title: "bayesian-shelf-life-arrhenius: reproducibility package for Bayesian multi-temperature shelf-life prediction (paper-A)"
+title: "bayesian-shelf-life-arrhenius: reproducibility package for \"Two-stage conjugate regression versus MCMC for Bayesian shelf-life prediction from accelerated stability data: a simulation study\""
 abstract: >-
-  Synthetic-data simulation study comparing a two-stage OLS/conjugate Bayesian
-  estimator, full MCMC, classical multi-temperature OLS, and the ICH Q1E
-  long-term baseline for pharmaceutical shelf-life prediction from accelerated
-  stability data, extending Faya et al. (2018).
-version: "1.1.1"
-date-released: "2026-11-16"
+  Reproducibility package for a synthetic-data simulation study, published in
+  the Journal of Biopharmaceutical Statistics, comparing a two-stage
+  OLS/conjugate Bayesian estimator, full MCMC, classical multi-temperature OLS,
+  and the ICH Q1E long-term baseline for pharmaceutical shelf-life prediction
+  from accelerated stability data, extending the framework of Faya et al.
+  (2018).
+version: "1.1.2"
+date-released: "2026-12-15"
 license: MIT
 authors:
   - given-names: Yasushi
@@ -26,6 +28,15 @@ keywords:
   - CMC
 references:
   - type: article
+    title: "Two-stage conjugate regression versus MCMC for Bayesian shelf-life prediction from accelerated stability data: a simulation study"
+    authors:
+      - family-names: Arai
+        given-names: Yasushi
+        orcid: "https://orcid.org/0009-0005-7300-4234"
+    journal: "Journal of Biopharmaceutical Statistics"
+    year: 2026
+    doi: "10.1080/10543406.2026.2767268"
+  - type: article
     title: "Using accelerated drug stability results to inform long-term studies in shelf life determination"
     authors:
       - family-names: Faya
@@ -42,9 +53,9 @@ references:
     year: 2018
     doi: "10.1002/sim.7663"
 notes: >-
-  The accompanying manuscript, "Two-stage conjugate regression versus MCMC for
+  The accompanying article, "Two-stage conjugate regression versus MCMC for
   Bayesian shelf-life prediction from accelerated stability data: a simulation
-  study", has been accepted for publication in the Journal of Biopharmaceutical
-  Statistics.
+  study", is published in the Journal of Biopharmaceutical Statistics
+  (https://doi.org/10.1080/10543406.2026.2767268).
   This repository contains code and synthetic data only; the manuscript PDF is
   not included.

@@ -4,6 +4,7 @@ Reproducibility package for the study
 
 > **Two-stage conjugate regression versus MCMC for Bayesian shelf-life prediction
 > from accelerated stability data: a simulation study**
+> *Journal of Biopharmaceutical Statistics* (2026) — https://doi.org/10.1080/10543406.2026.2767268
 > Yasushi Arai — ORCID [0009-0005-7300-4234](https://orcid.org/0009-0005-7300-4234)
 > Production Division, Alfresa Pharma Corporation, Osaka, Japan
 > *(This work was conducted independently of the author's employer, on personal
@@ -16,8 +17,9 @@ procedure, full MCMC (NUTS), classical multi-temperature OLS, and the ICH Q1E
 long-term baseline — across 81 core cases and 20 robustness cases.
 
 > **The manuscript is not included in this repository.** The paper text is
-> managed separately (in accordance with the publisher agreement) and has been
-> **accepted for publication in the *Journal of Biopharmaceutical Statistics***.
+> managed separately (in accordance with the publisher agreement) and is
+> **published in the *Journal of Biopharmaceutical Statistics***
+> ([doi:10.1080/10543406.2026.2767268](https://doi.org/10.1080/10543406.2026.2767268)).
 > This repository contains only the code and synthetic data needed to reproduce
 > the figures, tables, and metrics.
 
@@ -183,9 +185,9 @@ Please cite the software via `CITATION.cff` (archival **Zenodo DOI:
 concept DOI, which always resolves to the latest version) and the accompanying
 manuscript:
 
-> Arai, Y. Two-stage conjugate regression versus MCMC for Bayesian shelf-life
-> prediction from accelerated stability data: a simulation study. *Journal of
-> Biopharmaceutical Statistics*, accepted for publication (2026).
+> Arai, Y. (2026). Two-stage conjugate regression versus MCMC for Bayesian
+> shelf-life prediction from accelerated stability data: a simulation study.
+> *Journal of Biopharmaceutical Statistics*. https://doi.org/10.1080/10543406.2026.2767268
 
 and the work it extends:
 
@@ -194,6 +196,15 @@ and the work it extends:
 > *Statistics in Medicine*, 37(17), 2599–2615. https://doi.org/10.1002/sim.7663
 
 ## Release history
+
+### v1.1.2 — 2026-12-15
+
+Metadata only, after publication of the article. Adds the article DOI
+([`10.1080/10543406.2026.2767268`](https://doi.org/10.1080/10543406.2026.2767268)) to this README, to `CITATION.cff`
+(`references`, `notes`) and to `.zenodo.json` (`related_identifiers`,
+`isSupplementTo`); sets the title and description in `.zenodo.json`,
+`CITATION.cff` and `pyproject.toml` to the published article's title; sets the
+version to 1.1.2. No code, data, result or test differs from v1.1.1.
 
 ### v1.1.1 — 2026-11-16
 
